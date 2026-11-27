@@ -109,6 +109,11 @@ The project uses Microsoft SQL Server.
 
 A database backup (`CrudApp_Kimz.bak`) is included to make database restoration easier.
 
+
+## Screenshot 
+![CRUD App Screenshot](./CRUD-APP-Screenshot.jpg)
+
+
 ## 👩‍💻 Author
 
 **Ola Hassan**
