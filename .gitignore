@@ -1,0 +1,20 @@
+
+# Dependencies
+**/node_modules/
+
+# React build
+**/build/
+
+# ASP.NET Core build files
+**/bin/
+**/obj/
+**/.vs/
+
+# Environment and secrets
+**/.env
+**/.env.local
+
+# Operating system
+.DS_Store
+Thumbs.db
+React-Frontend/redux-router-crud-main/
